@@ -4,7 +4,7 @@
   "backward_year": 2009,
   "backward_offset": 140,
   "last_recent_timestamp": "2026-01-01T00:00:00Z",
-  "last_run": "2026-12-02T09:00:05.584Z",
+  "last_run": "2026-12-02T09:16:18.676Z",
   "total_ingested": {
     "movies": 102,
     "series": 56,
@@ -16,9 +16,9 @@
     "run_id": null
   },
   "credits_lock": {
-    "running": true,
-    "started_at": "2026-12-02T09:00:05.463Z",
-    "run_id": "68c80ce6-e9f9-4568-8dd9-b2fe021b45b0"
+    "running": false,
+    "started_at": null,
+    "run_id": null
   },
   "consecutive_empty_runs": 0,
   "repos_created_this_run": 0,
