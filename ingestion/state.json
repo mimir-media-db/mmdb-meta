@@ -2,9 +2,9 @@
   "backlog_offset": 140,
   "backlog_current_year": 2010,
   "backward_year": 2009,
-  "backward_offset": 70,
+  "backward_offset": 140,
   "last_recent_timestamp": "2026-01-01T00:00:00Z",
-  "last_run": "2026-12-11T04:02:25.427Z",
+  "last_run": "2026-12-11T04:02:45.737Z",
   "total_ingested": {
     "movies": 0,
     "series": 0,
