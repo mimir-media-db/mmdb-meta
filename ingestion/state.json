@@ -4,7 +4,7 @@
   "backward_year": 2009,
   "backward_offset": 350,
   "last_recent_timestamp": "2026-01-01T00:00:00Z",
-  "last_run": "2026-12-12T16:09:50.900Z",
+  "last_run": "2026-12-12T16:09:52.505Z",
   "total_ingested": {
     "movies": 78,
     "series": 50,
@@ -20,7 +20,7 @@
     "started_at": "2026-12-12T09:00:05.011Z",
     "run_id": "b0172b41-f923-436b-bae1-30f7b3fd36c2"
   },
-  "consecutive_empty_runs": 2,
+  "consecutive_empty_runs": 3,
   "repos_created_this_run": 0,
   "last_repo_created": null,
   "last_repo_created_at": null,
