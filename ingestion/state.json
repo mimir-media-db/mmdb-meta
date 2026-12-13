@@ -4,10 +4,10 @@
   "backward_year": 2009,
   "backward_offset": 70,
   "last_recent_timestamp": "2026-01-01T00:00:00Z",
-  "last_run": "2026-12-13T08:00:24.122Z",
+  "last_run": "2026-12-13T08:03:52.039Z",
   "total_ingested": {
-    "movies": 0,
-    "series": 0,
+    "movies": 109,
+    "series": 91,
     "people": 0
   },
   "lock": {
