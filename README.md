@@ -10,14 +10,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🎬 Movies | **127,886** |
-| 📺 Series | **33,135** |
+| 🎬 Movies | **127,991** |
+| 📺 Series | **33,198** |
 | 👤 People | **172,962** |
 | 📅 Years covered | **2000-2026** (27 repos) |
 | 🔤 People repos | **26** (a–z) |
 | 📦 Total repos | **56** |
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-15*
 
 ## 🏗️ Repository Structure
 
