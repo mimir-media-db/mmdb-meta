@@ -1,36 +1,8 @@
 {
-  "backlog_offset": 280,
-  "backlog_current_year": 2010,
-  "backward_year": 2009,
-  "backward_offset": 280,
-  "last_recent_timestamp": "2026-01-01T00:00:00Z",
-  "last_run": "2026-12-15T16:21:48.718Z",
-  "total_ingested": {
-    "movies": 86,
-    "series": 65,
-    "people": 0
-  },
-  "lock": {
-    "running": true,
-    "started_at": "2026-12-15T16:21:12.509Z",
-    "run_id": "265efb4e-cec0-4687-88d1-41d5abe4cd83"
-  },
-  "credits_lock": {
-    "running": true,
-    "started_at": "2026-12-15T09:00:04.775Z",
-    "run_id": "b0eeaaaa-ba44-4d17-bed3-49b188431dd6"
-  },
-  "consecutive_empty_runs": 3,
-  "repos_created_this_run": 0,
-  "last_repo_created": null,
-  "last_repo_created_at": null,
-  "current_year_offset_movies": 0,
-  "current_year_offset_series": 0,
-  "current_year": 2026,
-  "last_updated": "2026-12-15T00:41:01.100Z",
+  "last_updated": "2026-12-16T01:57:16.417Z",
   "totals": {
-    "movies": 127991,
-    "series": 33198,
+    "movies": 128077,
+    "series": 33263,
     "people": 172962
   },
   "year_range": {

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "org": "mimir-media-db",
   "repositories": [
     {
@@ -216,8 +216,8 @@
       "type": "year",
       "year": 2026,
       "url": "https://github.com/mimir-media-db/mmdb-2026",
-      "movies": 3788,
-      "series": 1743
+      "movies": 3874,
+      "series": 1808
     },
     {
       "name": "mmdb-meta",
@@ -421,8 +421,8 @@
     }
   ],
   "totals": {
-    "movies": 127991,
-    "series": 33198,
+    "movies": 128077,
+    "series": 33263,
     "people": 172962,
     "year_repos": 27,
     "people_repos": 26,
