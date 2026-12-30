@@ -4,16 +4,16 @@
   "backward_year": 2009,
   "backward_offset": 140,
   "last_recent_timestamp": "2026-01-01T00:00:00Z",
-  "last_run": "2026-12-30T20:48:01.477Z",
+  "last_run": "2026-12-30T20:48:02.796Z",
   "total_ingested": {
     "movies": 0,
     "series": 0,
     "people": 0
   },
   "lock": {
-    "running": true,
-    "started_at": "2026-12-30T20:47:10.517Z",
-    "run_id": "bd2ef98e-fcf7-4ada-8b50-0f577ce2140b"
+    "running": false,
+    "started_at": null,
+    "run_id": null
   },
   "credits_lock": {
     "running": false,
